@@ -7,11 +7,8 @@ I also created  [**SignalBleed.nyc**](https://signalbleed.nyc)
 , a live music discovery platform featuring a custom  [React music player](https://github.com/exitvillain/signalbleed-player)
  with adaptive streaming, likes, play counts, Artist Profiles, playlists, and real-time ranking — all running in production.
 
-I designed and built [**exitvillain.com**](https://exitvillain.com)
-, a cybersecurity-focused platform using Django, Docker, and AWS, with hands-on content covering topics like assembly, the call stack, and application behavior.
 
-
-On the systems side, I’ve built a Unix shell in C and a Windows process launcher in C#, focusing on process creation, I/O redirection, and OS-level behavior — the same primitives underlying command execution and post-exploitation techniques.
+On the systems side, I’ve built a Unix shell in C and a Windows process launcher in C#, focusing on process creation, I/O redirection, and OS-level behavior — the same primitives underlying command execution and post-exploitation techniques. I just kicked off a 4 part live code of this project! youtube link in the repo. 
 
 I’m currently preparing for the Certified Red Team Operator (CRTO), with a focus on Windows internals, process behavior, and offensive security.
 
