@@ -10,7 +10,7 @@ I build full-stack production systems and low-level security tooling—focusing 
 | :--- | :--- | :--- |
 | **[Unix Shell in C](https://github.com/c-shell])** | Systems & C | Built a Unix shell from scratch using POSIX syscalls (`fork`, `execvp`, `dup2`, `pipe`) with no third-party libraries • **[Watch 4-Part Live Code on YouTube](https://youtube.com/watch?v=04XoZA1hxS0)** |
 | **[AWS Sigma Portfolio](https://github.com/aws-sigma-portfolio)** | Detection Engineering | Custom Sigma detection rules engineered and validated against real AWS enumeration and privilege escalation telemetry |
-| **[SignalBleed.nyc](https://signalbleed.nyc)** | Full-Stack Production | Live music discovery platform featuring a custom React player with adaptive streaming, artist profiles, playlists, and real-time ranking |
+
 
 ---
 
