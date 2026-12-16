@@ -6,5 +6,5 @@ Live code available for the entire c-shell repository. Also, my music streaming 
 
 
 **Certifications & Focus:** MS in Computer Science (NYU) • PNPT • CRTP • Currently preparing for **CRTO** (Windows internals & adversary simulation)  
-**YouTube:** [@exitvillain](https://youtube.com) — *Programming for Hackers*
+**YouTube:** [@exitvillain](https://youtube.com) — *Programming tutorials and live codes*
 
