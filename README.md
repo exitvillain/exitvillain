@@ -2,17 +2,8 @@
 
 I build full-stack production systems and low-level security tooling—focusing on OS internals, process execution, and translating attacker tradecraft into high-fidelity detections.
 
----
+Live code available for the entire c-shell repository. Also, my music streaming site is live, check it out, signalbleed.nyc 
 
-### Featured Projects
-
-| Project | Domain | Highlights & Links |
-| :--- | :--- | :--- |
-| **[Unix Shell in C](https://github.com/c-shell])** | Systems & C | Built a Unix shell from scratch using POSIX syscalls (`fork`, `execvp`, `dup2`, `pipe`) with no third-party libraries • **[Watch 4-Part Live Code on YouTube](https://youtube.com/watch?v=04XoZA1hxS0)** |
-| **[AWS Sigma Portfolio](https://github.com/aws-sigma-portfolio)** | Detection Engineering | Custom Sigma detection rules engineered and validated against real AWS enumeration and privilege escalation telemetry |
-
-
----
 
 **Certifications & Focus:** MS in Computer Science (NYU) • PNPT • CRTP • Currently preparing for **CRTO** (Windows internals & adversary simulation)  
 **YouTube:** [@exitvillain](https://youtube.com) — *Programming for Hackers*
